@@ -1,0 +1,25 @@
+issue_key,issue_priority,issue_type,issue_summary
+WH-1,Medium,Epic,Database
+WH-10,High,Story,US-04: Tested console application
+WH-11,High,Story,Manage employee records
+WH-12,Medium,Story,View employee reporting hierarchy
+WH-13,High,Story,Submit leave request
+WH-14,High,Story,Approve or reject leave
+WH-15,High,Story,Calculate leave balance
+WH-16,High,Story,Record employee timesheets
+WH-17,Medium,Story,Calculate overtime
+WH-18,Medium,Story,View monthly work summary
+WH-19,High,Story,Manage performance reviews
+WH-2,Medium,Epic,Object-Oriented Programming
+WH-20,Medium,Story,Generate department headcount report
+WH-21,Medium,Story,Generate employee and HR reports
+WH-22,High,Story,Validate exceptions and console inputs
+WH-23,High,Story,Run automated tests and mocking
+WH-24,Low,Story,Prepare README and demonstration
+WH-3,Medium,Epic,Advanced Programming
+WH-4,Medium,Epic,Database Connectivity and Integration
+WH-5,Medium,Epic,Performance and Reporting
+WH-6,Medium,Epic,Testing and Documentation
+WH-7,High,Story,US-01: Validated database
+WH-8,Medium,Story,US-02: Validated domain objects
+WH-9,High,Story,US-03: HR reports and services
