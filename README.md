@@ -175,7 +175,8 @@ The database contains six main tables for storing employee information and HR op
 
 ### Entity Relationship Diagram
 
-![WorkHub Entity Relationship Diagram](WorkHub_ER.png)
+C:\Users\jayas\Downloads\WorkHub\sql\ER_Diagram.webp
+
 
 ### Database Relationships
 
