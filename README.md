@@ -173,10 +173,6 @@ The database contains six main tables for storing employee information and HR op
 | Timesheet | TimesheetID | Working hours and overtime |
 | PerformanceReview | ReviewID | Employee performance ratings |
 
-### Entity Relationship Diagram
-
-C:\Users\jayas\Downloads\WorkHub\sql\ER_Diagram.webp
-
 
 ### Database Relationships
 
@@ -665,21 +661,7 @@ Jira is used to organize epics, user stories, tasks, priorities, sprint dates an
 | Priorities | High and Medium |
 | Assignee | Jayasree R |
 
-### Jira Dashboard
 
-![WorkHub Jira Dashboard](Jira-1.png)
-
-### Jira Work Item Details
-
-![WorkHub Jira Work Items](Jira-2.png)
-
-The images capture the initial Jira setup. The following tables describe the revised four-sprint development plan.
-
-### Jira Project Link
-
-[View WorkHub Jira Backlog](https://jayasree2403206.atlassian.net/jira/software/projects/WH/boards/36/backlog)
-
----
 
 ## 20. Sprint Planning
 
@@ -922,11 +904,6 @@ The four-sprint Agile development plan provides a structured approach to organiz
 Hexaware Incremental Capstone Project  
 Python Track
 
-- [GitHub Profile](https://github.com/JAYASREE24032006)
-- [Project Repository](https://github.com/JAYASREE24032006/Incremental_Capstone_Hexaware_WORKHUB)
-- [LinkedIn](https://www.linkedin.com/in/jayasree-r-0391962bb)
-
----
 
 ### WorkHub – Employee and HR Management System
 
